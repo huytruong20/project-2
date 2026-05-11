@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" width="400" height="400">
+<defs>
+  <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" stop-color="#1a1a2e"/><stop offset="100%" stop-color="#16213e"/></linearGradient>
+  <linearGradient id="shoeGrad" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" stop-color="#FA5B0F"/><stop offset="50%" stop-color="#FF8C42"/><stop offset="100%" stop-color="#FA5B0F"/></linearGradient>
+  <radialGradient id="glow" cx="50%" cy="50%" r="35%"><stop offset="0%" stop-color="#FF8C42" stop-opacity="0.15"/><stop offset="100%" stop-color="#FF8C42" stop-opacity="0"/></radialGradient>
+  <filter id="shadow" x="-10%" y="-10%" width="130%" height="130%"><feDropShadow dx="0" dy="4" stdDeviation="8" flood-color="#000" flood-opacity="0.3"/></filter>
+</defs>
+<rect width="400" height="400" fill="url(#bgGrad)" rx="16"/>
+<rect x="0" y="0" width="400" height="400" fill="url(#glow)" rx="16"/>
+<g filter="url(#shadow)" >
+    <path d="M155,140 L155,230 C155,250 160,265 175,275 L210,290 C225,295 235,290 240,275 L245,250 L245,140 Z" fill="#FA5B0F" opacity="0.85"/>
+    <path d="M158,143 L158,228 C158,248 163,262 178,272 L212,287 C225,292 233,287 238,272 L242,248 L242,143 Z" fill="url(#shoeGrad)"/>
+    <line x1="158" y1="175" x2="242" y2="175" stroke="#ffffff" stroke-width="1.5" opacity="0.2"/>
+    <line x1="158" y1="185" x2="242" y2="185" stroke="#ffffff" stroke-width="1" opacity="0.15"/>
+    <path d="M165,155 L175,160 L165,165" stroke="#ffffff" stroke-width="1.5" fill="none" opacity="0.2"/>
+    <path d="M235,155 L225,160 L235,165" stroke="#ffffff" stroke-width="1.5" fill="none" opacity="0.2"/>
+    <rect x="158" y="140" width="84" height="22" rx="4" fill="#111111" opacity="0.25"/></g>
+<text x="200" y="42" text-anchor="middle" font-family="'Segoe UI',Arial,sans-serif" font-size="18" font-weight="700" letter-spacing="4" fill="#ffffff" opacity="0.9">NIKE</text>
+<line x1="150" y1="52" x2="250" y2="52" stroke="#FA5B0F" stroke-width="2" opacity="0.4"/>
+<text x="200" y="340" text-anchor="middle" font-family="'Segoe UI',Arial,sans-serif" font-size="11" fill="#ffffff" opacity="0.5">Vớ Nike Everyday Plus (3 đôi)</text>
+<text x="200" y="358" text-anchor="middle" font-family="'Segoe UI',Arial,sans-serif" font-size="10" fill="#FF8C42" opacity="0.4">HuyTruongStore</text>
+</svg>

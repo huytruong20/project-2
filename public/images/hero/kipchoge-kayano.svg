@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 600" width="1200" height="600">
+<defs>
+  <linearGradient id="heroBg" x1="0%" y1="0%" x2="100%" y2="100%">
+    <stop offset="0%" stop-color="#0a1a3d"/>
+    <stop offset="50%" stop-color="#163060"/>
+    <stop offset="100%" stop-color="#0a2a5a"/>
+  </linearGradient>
+  <radialGradient id="heroGlow" cx="70%" cy="50%" r="45%">
+    <stop offset="0%" stop-color="#52A4E0" stop-opacity="0.2"/>
+    <stop offset="100%" stop-color="#1E56A0" stop-opacity="0"/>
+  </radialGradient>
+  <linearGradient id="shoeGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+    <stop offset="0%" stop-color="#1E56A0"/>
+    <stop offset="50%" stop-color="#52A4E0"/>
+    <stop offset="100%" stop-color="#1E56A0"/>
+  </linearGradient>
+  <filter id="shadow"><feDropShadow dx="0" dy="8" stdDeviation="15" flood-color="#000" flood-opacity="0.4"/></filter>
+</defs>
+<rect width="1200" height="600" fill="url(#heroBg)"/>
+<rect width="1200" height="600" fill="url(#heroGlow)"/>
+
+<!-- Grid pattern -->
+<g opacity="0.05" stroke="#ffffff" stroke-width="1">
+  <line x1="0" y1="100" x2="1200" y2="100"/><line x1="0" y1="200" x2="1200" y2="200"/>
+  <line x1="0" y1="300" x2="1200" y2="300"/><line x1="0" y1="400" x2="1200" y2="400"/>
+  <line x1="0" y1="500" x2="1200" y2="500"/>
+  <line x1="200" y1="0" x2="200" y2="600"/><line x1="400" y1="0" x2="400" y2="600"/>
+  <line x1="600" y1="0" x2="600" y2="600"/><line x1="800" y1="0" x2="800" y2="600"/>
+  <line x1="1000" y1="0" x2="1000" y2="600"/>
+</g>
+
+<!-- Large shoe -->
+<g filter="url(#shadow)" transform="translate(580,80) rotate(-12 250 200)">
+  <path d="M50,320 C35,295 28,250 40,210 L80,170 C120,135 180,118 250,115 L350,112 C420,110 480,118 520,140 L570,168 C600,190 612,220 608,260 C600,300 575,325 540,335 L440,345 C380,350 310,352 250,348 C170,342 100,335 65,328 Z" fill="#1E56A0" opacity="0.85"/>
+  <path d="M55,318 C40,293 33,248 45,208 L85,168 C125,133 185,116 255,113 L350,110 C420,108 480,116 518,138 L568,166 C598,188 610,218 606,258 C598,298 573,323 538,333 L438,343 C378,348 308,350 248,346 C168,340 98,333 63,326 Z" fill="url(#shoeGrad)"/>
+  <path d="M110,285 C105,265 105,240 120,220 L165,195 C200,178 250,170 310,168 L380,166 C420,168 455,178 480,195 L510,215 C525,235 530,260 520,285 C500,305 470,315 430,320 L310,325 C220,322 155,310 120,296 Z" fill="#003DA5" opacity="0.2"/>
+</g>
+
+<!-- Text left side -->
+<text x="80" y="180" font-family="'Segoe UI',Arial,sans-serif" font-size="16" font-weight="600" letter-spacing="8" fill="#52A4E0" opacity="0.8">ASICS RUNNING</text>
+<text x="80" y="250" font-family="'Segoe UI',Arial,sans-serif" font-size="64" font-weight="900" fill="#ffffff" letter-spacing="-1">GEL-KAYANO</text>
+<text x="80" y="320" font-family="'Segoe UI',Arial,sans-serif" font-size="64" font-weight="900" fill="#52A4E0" letter-spacing="-1">31</text>
+<text x="80" y="370" font-family="'Segoe UI',Arial,sans-serif" font-size="18" fill="#ffffff" opacity="0.6">Kipchoge's Choice — Huyền thoại chạy bộ</text>
+
+<!-- Decorative elements -->
+<circle cx="500" cy="300" r="180" stroke="#52A4E0" stroke-width="1" fill="none" opacity="0.08"/>
+<circle cx="500" cy="300" r="220" stroke="#52A4E0" stroke-width="1" fill="none" opacity="0.05"/>
+
+<!-- ASICS logo triangles bottom right -->
+<g fill="#ffffff" opacity="0.1" transform="translate(1020,480)">
+  <path d="M0,60 L30,0 L60,60 Z"/>
+  <path d="M35,60 L65,0 L95,60 Z"/>
+  <path d="M70,60 L100,0 L130,60 Z"/>
+</g>
+
+<text x="80" y="560" font-family="'Segoe UI',Arial,sans-serif" font-size="12" fill="#ffffff" opacity="0.3" letter-spacing="2">HUYTRUONGSTORE.COM</text>
+</svg>

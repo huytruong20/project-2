@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" width="400" height="400">
+<defs>
+  <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" stop-color="#1a1a2e"/><stop offset="100%" stop-color="#16213e"/></linearGradient>
+  <linearGradient id="shoeGrad" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" stop-color="#FA5B0F"/><stop offset="50%" stop-color="#FF8C42"/><stop offset="100%" stop-color="#FA5B0F"/></linearGradient>
+  <radialGradient id="glow" cx="50%" cy="50%" r="35%"><stop offset="0%" stop-color="#FF8C42" stop-opacity="0.15"/><stop offset="100%" stop-color="#FF8C42" stop-opacity="0"/></radialGradient>
+  <filter id="shadow" x="-10%" y="-10%" width="130%" height="130%"><feDropShadow dx="0" dy="4" stdDeviation="8" flood-color="#000" flood-opacity="0.3"/></filter>
+</defs>
+<rect width="400" height="400" fill="url(#bgGrad)" rx="16"/>
+<rect x="0" y="0" width="400" height="400" fill="url(#glow)" rx="16"/>
+<g filter="url(#shadow)" >
+    <path d="M85,252 C78,240 75,218 80,198 L98,178 C120,160 158,152 195,150 L235,148 C275,147 310,152 332,165 L352,180 C362,195 365,215 360,235 C352,250 338,258 318,260 L268,263 C233,265 198,265 168,263 C130,259 102,256 90,254 Z" fill="#FA5B0F" opacity="0.85"/>
+    <path d="M90,250 C83,238 80,216 85,196 L103,176 C125,158 163,150 200,148 L235,146 C275,145 310,150 330,163 L350,178 C360,193 363,213 358,233 C350,248 336,256 316,258 L266,261 C231,263 196,263 166,261 C128,257 100,254 88,252 Z" fill="url(#shoeGrad)"/>
+    <rect x="145" y="235" width="120" height="14" rx="7" fill="#111111" opacity="0.2"/>
+    <path d="M120,195 C140,185 175,180 215,178 C255,180 285,185 305,195" stroke="#ffffff" stroke-width="1.5" fill="none" opacity="0.15"/>
+    <ellipse cx="210" cy="268" rx="128" ry="9" fill="#FA5B0F" opacity="0.12"/></g>
+<text x="200" y="42" text-anchor="middle" font-family="'Segoe UI',Arial,sans-serif" font-size="18" font-weight="700" letter-spacing="4" fill="#ffffff" opacity="0.9">NIKE</text>
+<line x1="150" y1="52" x2="250" y2="52" stroke="#FA5B0F" stroke-width="2" opacity="0.4"/>
+<text x="200" y="340" text-anchor="middle" font-family="'Segoe UI',Arial,sans-serif" font-size="11" fill="#ffffff" opacity="0.5">Nike Metcon 9 Nam</text>
+<text x="200" y="358" text-anchor="middle" font-family="'Segoe UI',Arial,sans-serif" font-size="10" fill="#FF8C42" opacity="0.4">HuyTruongStore</text>
+</svg>

@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" width="400" height="400">
+<defs>
+  <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" stop-color="#1a1a2e"/><stop offset="100%" stop-color="#16213e"/></linearGradient>
+  <linearGradient id="shoeGrad" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" stop-color="#FA5B0F"/><stop offset="50%" stop-color="#FF8C42"/><stop offset="100%" stop-color="#FA5B0F"/></linearGradient>
+  <radialGradient id="glow" cx="50%" cy="50%" r="35%"><stop offset="0%" stop-color="#FF8C42" stop-opacity="0.15"/><stop offset="100%" stop-color="#FF8C42" stop-opacity="0"/></radialGradient>
+  <filter id="shadow" x="-10%" y="-10%" width="130%" height="130%"><feDropShadow dx="0" dy="4" stdDeviation="8" flood-color="#000" flood-opacity="0.3"/></filter>
+</defs>
+<rect width="400" height="400" fill="url(#bgGrad)" rx="16"/>
+<rect x="0" y="0" width="400" height="400" fill="url(#glow)" rx="16"/>
+<g filter="url(#shadow)" >
+    <path d="M85,250 C80,240 78,218 82,198 L95,182 C115,168 150,160 190,158 L235,156 C275,155 310,160 330,170 L348,182 C358,195 360,212 355,232 C348,248 335,256 315,258 L265,262 C230,264 195,264 165,262 C130,258 100,255 90,252 Z" fill="#FA5B0F" opacity="0.85"/>
+    <path d="M90,248 C85,238 83,216 87,196 L100,180 C120,166 155,158 195,156 L235,154 C275,153 310,158 328,168 L346,180 C356,193 358,210 353,230 C346,246 333,254 313,256 L263,260 C228,262 193,262 163,260 C128,256 98,253 88,250 Z" fill="url(#shoeGrad)"/>
+    <path d="M108,200 L120,185 C138,175 170,170 210,168 L255,167 C290,168 315,175 328,185 L340,200 C342,215 338,230 325,240 L210,245 C140,242 112,225 110,210 Z" fill="#111111" opacity="0.2"/>
+    <circle cx="315" cy="210" r="8" fill="#ffffff" opacity="0.15"/>
+    <circle cx="310" cy="228" r="6" fill="#ffffff" opacity="0.12"/>
+    <ellipse cx="210" cy="266" rx="130" ry="9" fill="#FA5B0F" opacity="0.12"/></g>
+<text x="200" y="42" text-anchor="middle" font-family="'Segoe UI',Arial,sans-serif" font-size="18" font-weight="700" letter-spacing="4" fill="#ffffff" opacity="0.9">NIKE</text>
+<line x1="150" y1="52" x2="250" y2="52" stroke="#FA5B0F" stroke-width="2" opacity="0.4"/>
+<text x="200" y="340" text-anchor="middle" font-family="'Segoe UI',Arial,sans-serif" font-size="11" fill="#ffffff" opacity="0.5">Nike Air Force 1 '07 Unisex</text>
+<text x="200" y="358" text-anchor="middle" font-family="'Segoe UI',Arial,sans-serif" font-size="10" fill="#FF8C42" opacity="0.4">HuyTruongStore</text>
+</svg>

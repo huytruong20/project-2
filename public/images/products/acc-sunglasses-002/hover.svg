@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" width="400" height="400">
+<defs>
+  <linearGradient id="bgGrad" x1="100%" y1="0%" x2="0%" y2="100%"><stop offset="0%" stop-color="#1a1a2e"/><stop offset="100%" stop-color="#16213e"/></linearGradient>
+  <linearGradient id="shoeGrad" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" stop-color="#FA5B0F"/><stop offset="50%" stop-color="#FF8C42"/><stop offset="100%" stop-color="#FA5B0F"/></linearGradient>
+  <radialGradient id="glow" cx="50%" cy="50%" r="35%"><stop offset="0%" stop-color="#FF8C42" stop-opacity="0.25"/><stop offset="100%" stop-color="#FF8C42" stop-opacity="0"/></radialGradient>
+  <filter id="shadow" x="-10%" y="-10%" width="130%" height="130%"><feDropShadow dx="0" dy="4" stdDeviation="8" flood-color="#000" flood-opacity="0.3"/></filter>
+</defs>
+<rect width="400" height="400" fill="url(#bgGrad)" rx="16"/>
+<rect x="0" y="0" width="400" height="400" fill="url(#glow)" rx="16"/>
+<g filter="url(#shadow)" transform="rotate(-5 200 200) translate(0,-8)">
+    <path d="M100,195 C105,175 130,165 160,163 L185,162 C195,162 200,165 205,162 L240,163 C270,165 295,175 300,195 C305,218 290,235 265,237 C240,239 220,225 210,210 C205,203 200,203 195,210 C185,225 165,239 140,237 C115,235 95,218 100,195Z" fill="#FA5B0F" opacity="0.85"/>
+    <path d="M103,195 C108,177 132,168 162,166 L185,165 C195,165 200,168 205,165 L238,166 C268,168 292,177 297,195 C302,216 288,232 263,234 C240,236 222,222 212,208 C207,201 200,201 198,208 C188,222 168,236 143,234 C118,232 98,216 103,195Z" fill="url(#shoeGrad)"/>
+    <path d="M160,166 L185,165 C195,165 200,168 205,165 L240,166" stroke="#111111" stroke-width="4" fill="none" opacity="0.6" stroke-linecap="round"/>
+    <path d="M100,185 L80,178 C70,175 60,178 55,185" stroke="#111111" stroke-width="3" fill="none" opacity="0.4" stroke-linecap="round"/>
+    <path d="M300,185 L320,178 C330,175 340,178 345,185" stroke="#111111" stroke-width="3" fill="none" opacity="0.4" stroke-linecap="round"/>
+    <ellipse cx="155" cy="200" rx="35" ry="25" fill="#FF8C42" opacity="0.15"/>
+    <ellipse cx="250" cy="200" rx="35" ry="25" fill="#FF8C42" opacity="0.15"/></g>
+<text x="200" y="42" text-anchor="middle" font-family="'Segoe UI',Arial,sans-serif" font-size="18" font-weight="700" letter-spacing="4" fill="#ffffff" opacity="0.9">NIKE</text>
+<line x1="150" y1="52" x2="250" y2="52" stroke="#FA5B0F" stroke-width="2" opacity="0.4"/>
+<text x="200" y="340" text-anchor="middle" font-family="'Segoe UI',Arial,sans-serif" font-size="11" fill="#ffffff" opacity="0.5">Kính Nike Windshield Elite</text>
+<text x="200" y="358" text-anchor="middle" font-family="'Segoe UI',Arial,sans-serif" font-size="10" fill="#FF8C42" opacity="0.4">HuyTruongStore</text>
+</svg>

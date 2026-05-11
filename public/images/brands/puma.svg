@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" width="400" height="300">
+<defs>
+  <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" stop-color="#1a0a14"/><stop offset="100%" stop-color="#3d1a2a"/></linearGradient>
+  <radialGradient id="glow" cx="50%" cy="50%" r="40%"><stop offset="0%" stop-color="#E42526" stop-opacity="0.2"/><stop offset="100%" stop-color="#E42526" stop-opacity="0"/></radialGradient>
+</defs>
+<rect width="400" height="300" fill="url(#bg)" rx="16"/>
+<rect width="400" height="300" fill="url(#glow)" rx="16"/>
+<path d="M150,180 C155,160 165,145 180,140 C195,135 210,140 220,150 C230,160 235,175 230,185 C225,175 215,165 205,162 C195,159 185,162 180,170 C175,178 172,188 175,195 L165,195 C162,188 155,185 150,180Z" fill="#ffffff"/>
+    <circle cx="228" cy="142" r="6" fill="#ffffff"/>
+    <path d="M230,150 L260,130 L255,140 L270,135" stroke="#ffffff" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="200" y="240" text-anchor="middle" font-family="'Segoe UI',Arial,sans-serif" font-size="14" font-weight="600" letter-spacing="3" fill="#ffffff" opacity="0.5">PUMA</text>
+<line x1="160" y1="250" x2="240" y2="250" stroke="#E42526" stroke-width="2" opacity="0.4"/>
+</svg>

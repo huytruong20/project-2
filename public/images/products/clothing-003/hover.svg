@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" width="400" height="400">
+<defs>
+  <linearGradient id="bgGrad" x1="100%" y1="0%" x2="0%" y2="100%"><stop offset="0%" stop-color="#1a1a2e"/><stop offset="100%" stop-color="#16213e"/></linearGradient>
+  <linearGradient id="shoeGrad" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" stop-color="#FA5B0F"/><stop offset="50%" stop-color="#FF8C42"/><stop offset="100%" stop-color="#FA5B0F"/></linearGradient>
+  <radialGradient id="glow" cx="50%" cy="50%" r="35%"><stop offset="0%" stop-color="#FF8C42" stop-opacity="0.25"/><stop offset="100%" stop-color="#FF8C42" stop-opacity="0"/></radialGradient>
+  <filter id="shadow" x="-10%" y="-10%" width="130%" height="130%"><feDropShadow dx="0" dy="4" stdDeviation="8" flood-color="#000" flood-opacity="0.3"/></filter>
+</defs>
+<rect width="400" height="400" fill="url(#bgGrad)" rx="16"/>
+<rect x="0" y="0" width="400" height="400" fill="url(#glow)" rx="16"/>
+<g filter="url(#shadow)" transform="rotate(-3 200 200) translate(0,-5)">
+    <path d="M135,160 L265,160 C270,160 275,165 275,170 L275,195 L255,280 C253,288 248,292 240,292 L210,292 C205,292 202,288 200,280 C198,288 195,292 190,292 L160,292 C152,292 147,288 145,280 L125,195 L125,170 C125,165 130,160 135,160Z" fill="#FA5B0F" opacity="0.85"/>
+    <path d="M137,163 L263,163 C268,163 272,168 272,173 L272,195 L253,278 C251,285 246,289 238,289 L212,289 C207,289 204,285 202,278 C200,285 197,289 192,289 L162,289 C154,289 149,285 147,278 L128,195 L128,173 C128,168 132,163 137,163Z" fill="url(#shoeGrad)"/>
+    <line x1="200" y1="195" x2="200" y2="280" stroke="#111111" stroke-width="2" opacity="0.2"/>
+    <rect x="170" y="170" width="60" height="15" rx="4" fill="#111111" opacity="0.15"/>
+    <circle cx="200" cy="177" r="3" fill="#FF8C42" opacity="0.3"/></g>
+<text x="200" y="42" text-anchor="middle" font-family="'Segoe UI',Arial,sans-serif" font-size="18" font-weight="700" letter-spacing="4" fill="#ffffff" opacity="0.9">NIKE</text>
+<line x1="150" y1="52" x2="250" y2="52" stroke="#FA5B0F" stroke-width="2" opacity="0.4"/>
+<text x="200" y="370" text-anchor="middle" font-family="'Segoe UI',Arial,sans-serif" font-size="11" fill="#ffffff" opacity="0.5">Quần Short Nike Challenger Nam</text>
+<text x="200" y="388" text-anchor="middle" font-family="'Segoe UI',Arial,sans-serif" font-size="10" fill="#FF8C42" opacity="0.4">HuyTruongStore</text>
+</svg>

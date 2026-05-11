@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" width="400" height="400">
+<defs>
+  <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" stop-color="#0a1a3d"/><stop offset="100%" stop-color="#163060"/></linearGradient>
+  <linearGradient id="shoeGrad" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" stop-color="#1E56A0"/><stop offset="50%" stop-color="#52A4E0"/><stop offset="100%" stop-color="#1E56A0"/></linearGradient>
+  <radialGradient id="glow" cx="50%" cy="50%" r="35%"><stop offset="0%" stop-color="#52A4E0" stop-opacity="0.15"/><stop offset="100%" stop-color="#52A4E0" stop-opacity="0"/></radialGradient>
+  <filter id="shadow" x="-10%" y="-10%" width="130%" height="130%"><feDropShadow dx="0" dy="4" stdDeviation="8" flood-color="#000" flood-opacity="0.3"/></filter>
+</defs>
+<rect width="400" height="400" fill="url(#bgGrad)" rx="16"/>
+<rect x="0" y="0" width="400" height="400" fill="url(#glow)" rx="16"/>
+<g filter="url(#shadow)" >
+    <path d="M80,255 C75,245 72,225 78,205 L95,185 C115,165 150,155 185,152 L230,150 C270,148 305,152 325,160 L345,172 C358,182 365,198 362,218 C358,238 345,252 325,258 L280,262 C250,264 210,265 180,263 C140,260 105,258 90,256 Z" fill="#1E56A0" opacity="0.85"/>
+    <path d="M85,253 C80,243 77,223 83,203 L100,183 C120,163 155,153 190,150 L230,148 C270,146 305,150 323,158 L343,170 C356,180 363,196 360,216 C356,236 343,250 323,256 L278,260 C248,262 208,263 178,261 C138,258 103,256 88,254 Z" fill="url(#shoeGrad)"/>
+    <path d="M110,240 C108,230 108,218 115,208 L135,195 C155,185 180,180 210,178 L250,177 C280,178 300,182 315,190 L330,200 C338,210 340,222 335,235 C325,245 310,250 290,252 L210,254 C160,252 130,248 115,244 Z" fill="#003DA5" opacity="0.25"/>
+    <path d="M155,175 L175,165 C190,160 210,158 230,160 L260,165" stroke="#ffffff" stroke-width="1.5" fill="none" opacity="0.2"/>
+    <path d="M140,190 L165,178 C185,170 215,168 245,172 L275,180" stroke="#ffffff" stroke-width="1" fill="none" opacity="0.15"/>
+    <ellipse cx="210" cy="268" rx="130" ry="10" fill="#1E56A0" opacity="0.12"/></g>
+<text x="200" y="42" text-anchor="middle" font-family="'Segoe UI',Arial,sans-serif" font-size="18" font-weight="700" letter-spacing="4" fill="#ffffff" opacity="0.9">ASICS</text>
+<line x1="150" y1="52" x2="250" y2="52" stroke="#1E56A0" stroke-width="2" opacity="0.4"/>
+<text x="200" y="340" text-anchor="middle" font-family="'Segoe UI',Arial,sans-serif" font-size="11" fill="#ffffff" opacity="0.5">Asics GEL-Nimbus 26 Nữ</text>
+<text x="200" y="358" text-anchor="middle" font-family="'Segoe UI',Arial,sans-serif" font-size="10" fill="#52A4E0" opacity="0.4">HuyTruongStore</text>
+</svg>

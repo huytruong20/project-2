@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" width="400" height="300">
+<defs>
+  <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" stop-color="#111111"/><stop offset="100%" stop-color="#2a2a2a"/></linearGradient>
+  <radialGradient id="glow" cx="50%" cy="50%" r="40%"><stop offset="0%" stop-color="#FA5B0F" stop-opacity="0.2"/><stop offset="100%" stop-color="#FA5B0F" stop-opacity="0"/></radialGradient>
+</defs>
+<rect width="400" height="300" fill="url(#bg)" rx="16"/>
+<rect width="400" height="300" fill="url(#glow)" rx="16"/>
+<path d="M85,165 C90,155 105,140 130,135 C155,130 185,138 200,145 C215,152 240,168 260,178 C280,188 305,195 315,185 C310,190 295,200 275,198 C255,196 230,182 210,172 C190,162 165,148 145,145 C125,142 108,148 100,158 Z" fill="#ffffff"/>
+<text x="200" y="240" text-anchor="middle" font-family="'Segoe UI',Arial,sans-serif" font-size="14" font-weight="600" letter-spacing="3" fill="#ffffff" opacity="0.5">NIKE</text>
+<line x1="160" y1="250" x2="240" y2="250" stroke="#FA5B0F" stroke-width="2" opacity="0.4"/>
+</svg>

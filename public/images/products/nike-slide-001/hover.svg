@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" width="400" height="400">
+<defs>
+  <linearGradient id="bgGrad" x1="100%" y1="0%" x2="0%" y2="100%"><stop offset="0%" stop-color="#1a1a2e"/><stop offset="100%" stop-color="#16213e"/></linearGradient>
+  <linearGradient id="shoeGrad" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" stop-color="#FA5B0F"/><stop offset="50%" stop-color="#FF8C42"/><stop offset="100%" stop-color="#FA5B0F"/></linearGradient>
+  <radialGradient id="glow" cx="50%" cy="50%" r="35%"><stop offset="0%" stop-color="#FF8C42" stop-opacity="0.25"/><stop offset="100%" stop-color="#FF8C42" stop-opacity="0"/></radialGradient>
+  <filter id="shadow" x="-10%" y="-10%" width="130%" height="130%"><feDropShadow dx="0" dy="4" stdDeviation="8" flood-color="#000" flood-opacity="0.3"/></filter>
+</defs>
+<rect width="400" height="400" fill="url(#bgGrad)" rx="16"/>
+<rect x="0" y="0" width="400" height="400" fill="url(#glow)" rx="16"/>
+<g filter="url(#shadow)" transform="rotate(-8 200 200) translate(5,-10)">
+    <path d="M100,232 C92,225 88,215 92,205 L110,198 C140,192 180,190 220,190 C260,190 295,193 315,198 L332,205 C338,215 335,225 325,232 C315,240 290,245 255,247 L200,248 C160,247 130,244 112,238 Z" fill="#FA5B0F" opacity="0.85"/>
+    <path d="M105,230 C97,223 93,213 97,203 L115,196 C145,190 185,188 225,188 C265,188 295,191 315,196 L330,203 C336,213 333,223 323,230 C313,238 288,243 253,245 L200,246 C160,245 130,242 110,236 Z" fill="url(#shoeGrad)"/>
+    <path d="M170,195 C175,172 188,160 205,155 C222,160 235,172 240,195" stroke="#111111" stroke-width="14" fill="none" opacity="0.5" stroke-linecap="round"/>
+    <path d="M172,195 C177,174 189,163 205,158 C221,163 233,174 238,195" stroke="#FF8C42" stroke-width="8" fill="none" opacity="0.4" stroke-linecap="round"/>
+    <ellipse cx="210" cy="252" rx="115" ry="7" fill="#FA5B0F" opacity="0.12"/></g>
+<text x="200" y="42" text-anchor="middle" font-family="'Segoe UI',Arial,sans-serif" font-size="18" font-weight="700" letter-spacing="4" fill="#ffffff" opacity="0.9">NIKE</text>
+<line x1="150" y1="52" x2="250" y2="52" stroke="#FA5B0F" stroke-width="2" opacity="0.4"/>
+<text x="200" y="340" text-anchor="middle" font-family="'Segoe UI',Arial,sans-serif" font-size="11" fill="#ffffff" opacity="0.5">Nike Victori One Slide Nam</text>
+<text x="200" y="358" text-anchor="middle" font-family="'Segoe UI',Arial,sans-serif" font-size="10" fill="#FF8C42" opacity="0.4">HuyTruongStore</text>
+</svg>
